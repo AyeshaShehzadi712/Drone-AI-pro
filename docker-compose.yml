@@ -1,0 +1,12 @@
+services:
+  chatbot:
+    build: .
+    container_name: droneaipro-rag
+    env_file: .env
+    ports:
+      # host:container — 8300 keeps this off your other bots' ports
+      - "8300:8000"
+    volumes:
+      # persist Chroma vectors and let you edit docs without rebuilding
+      - ./data:/app/data
+    restart: unless-stopped

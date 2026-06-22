@@ -1,0 +1,5 @@
+fastapi>=0.110
+uvicorn[standard]>=0.29
+openai>=1.30
+chromadb>=0.5
+pydantic-settings>=2.2
